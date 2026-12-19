@@ -1,0 +1,10 @@
+{
+  "device": "CPU",
+  "train_seconds": 1575.9,
+  "epochs_run": null,
+  "mAP50": 0.995,
+  "mAP50-95": 0.9748673701298701,
+  "precision": 0.9983721085820579,
+  "recall": 1.0,
+  "best_weights": "runs/signature_yolov8n/weights/best.pt"
+}
